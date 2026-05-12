@@ -1,0 +1,22 @@
+model_path:
+  embedding_model: /home/jbecker/sentence-transformers/all-MiniLM-L6-v2
+  llm_model: /home/jbecker/mistralai/Mistral-7B-Instruct-v0.3
+
+data_dir: ./data
+phenotype_to_genes: ./data/phenotype_to_genes.txt
+
+show_progress_bar: false
+llm_do_sample: false
+
+top_k_default: 1
+llm_max_new_tokens: 512
+llm_temperature: 0.0
+top_n_genes = 5
+
+
+logging_level: INFO
+
+symptom_extraction_prompt: |
+  You are a clinical assistant. Extract ALL patient symptoms/phenotypes from the following note as a comma-separated list, all lowercase, with no explanation.
+  ---
+  {clinical_note}
