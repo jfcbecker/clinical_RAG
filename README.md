@@ -1,10 +1,3 @@
-# SeqOne ML engineer challenge
-
-
-## Intro
-
-Welcome to the SeqOne Machine Learning engineering challenge. Thank you for taking some of your time for this test. This test asks you to implement a little project around agentic AI, LLM and the kind of questions we are currently dealing with. It is meant to let you have a first approach on current themes we are working on. The goal is also to have a starting point for a conversation in a second interview where we'll review, and discuss the options.
-
 ## Subject
 
 The use of LLM and agents is relevant in the context of medical analysis where we deal with raw clinical notes. LLM are a powerful tool to capture information from text, and to generate insights from it. However it is important to complete them with external information, to make sure the generated response are reliable.
